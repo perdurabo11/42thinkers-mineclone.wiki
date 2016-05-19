@@ -1,0 +1,1 @@
+Liste der Teilnehmer :+1: Ostermann, Buljan, Goldes, Moses
